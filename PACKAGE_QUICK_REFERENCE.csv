@@ -1,0 +1,37 @@
+Category,Package,Purpose,Version Constraint,Usage Frequency,Key Functions/Features,Articles Using,Domain Specificity
+Clinical Trial Analysis,tern,Statistical analysis & table building,Latest,Universal,"basic_table, split_cols_by, analyze_vars, count_patients_with_event, estimate_proportion, summarize_ancova, summarize_coxreg",137,Clinical trial tables
+Clinical Trial Analysis,tern.mmrm,Mixed models for repeated measures,Latest,Medium,"fit_mmrm, model fitting for continuous endpoints",4-5,Efficacy (advanced)
+Clinical Trial Analysis,tern.rbmi,Reference-based multiple imputation,Latest,Low,"RBMI for missing data handling, FDA-compliant",1-2,Efficacy (missing data)
+Clinical Trial Analysis,rtables,Hierarchical table formatting,Latest,Universal,"split_cols_by, split_rows_by, build_table, prune_table, sort_at_path",137,Professional tables
+Clinical Trial Analysis,rlistings,Patient-level detailed listings,Latest,High,as_listing,29,Detail tables
+Clinical Trial Analysis,random.cdisc.data,Synthetic CDISC clinical trial data,Latest,Universal,"cadsl, cadae, cadlb, cadrs, cadtte, cadvs",137,Test data
+Clinical Trial Analysis,nestcolor,Pharma-standard color palettes,Latest,Medium-High,"nest_palette, nest_palette_accessible",19+ graphs,Consistency
+Data Manipulation,dplyr,Grammar of data manipulation,Latest,Universal,"filter, mutate, select, left_join, group_by, case_when, arrange",130+,Core workflow
+Data Manipulation,tidyr,Data reshaping,Latest,Medium,"pivot_longer, pivot_wider, separate, unite, drop_na",30+,Data reshaping
+Data Manipulation,stringr,String manipulation,Latest,Medium,"str_trim, str_remove, str_extract, str_detect",25+,Text processing
+Data Manipulation,forcats,Factor/categorical handling,Latest,Medium-High,"fct_relevel, fct_reorder, fct_collapse, relevel",40+,Categorical vars
+Data Manipulation,lubridate,Date/time operations,Latest,Low-Medium,"ymd, dmy, interval, days, format_ISO8601",10+,Date calculations
+Data Manipulation,tibble,Modern data frames,Latest,Low,Enhanced printing,Implicit,Data display
+Visualization,ggplot2,Grammar of graphics,Latest,High,"geom_point, geom_line, geom_col, scale_fill_manual",19 graphs,All visualizations
+Visualization,ggrepel,Smart label placement,Latest,Medium,"geom_text_repel, geom_label_repel",8+ graphs,Scatter plots
+Visualization,cowplot,Multi-panel plots,Latest,Medium,"plot_grid, draw_label",5-8 articles,Complex layouts
+Visualization,grid,Low-level graphics,Latest,Low,Implicit dependency,Implicit,Base graphics
+Visualization,svglite,SVG vector graphics export,Latest,Universal,SVG format rendering,All graphs,Vector output
+Visualization,scales,Scale transformations & formatting,Latest,Medium,"scale_y_continuous, label_percent, label_number",10+ articles,Axis formatting
+Statistics,binom,Binomial confidence intervals,Latest,Medium,"binom.confint with multiple methods",6+ articles,Binary endpoints
+Statistics,broom,Tidy statistical outputs,Latest,Medium,"tidy, glance, augment",6+ articles,Model outputs
+Statistics,DescTools,Descriptive statistics utilities,Latest,Low,"Median, MeanCI, FisherCI",2-3 articles,Specialized stats
+Statistics,stats,Base R statistics,Included,Implicit,"lm, glm, t.test, cor, dist",Implicit,Hypothesis testing
+Formatting,formatters,Cell & column formatting,Latest,Implicit,"Format specifications (xx.xx, xx (xx.x%))",137,Number formatting
+Interactive,teal,Data app framework,Latest,Medium,"init, tdata, modules",15+ articles,Interactive exploration
+Interactive,teal.modules.clinical,Clinical-specific modules,Latest,Medium,"tm_t_ae, tm_t_lab, tm_t_vs, tm_t_tte",15+ articles,Clinical modules
+Interactive,teal.modules.general,General-purpose modules,Latest,Medium,"tm_data_table, tm_g_scatterplot, tm_variable_browser",10+ articles,General modules
+Interactive,teal.transform,Dynamic data manipulation,Latest,Implicit,Filtering & subsetting,Implicit,Interactive features
+Interactive,shinylive,Browser-based Shiny,Latest,Low,"Full interactive apps in browser",Few articles,Complex interactivity
+Publishing,quarto,Document rendering (>= 1.4),>= 1.4,Universal,"Quarto rendering, code execution, HTML generation",137,Dynamic documents
+Publishing,knitr,Code execution & output capture,Latest,Universal,"Code chunks, caching, custom hooks",137,Document engine
+Testing,testthat,Unit testing & snapshots,Edition 3,Universal,"expect_snapshot, snapshot_accept, test_file",137,Regression detection
+Testing,vdiffr,Visual regression testing,Latest,Medium,"expect_doppelganger, manage_cases",19 graphs,Plot regression
+Testing,webshot2,Web page screenshots,Latest,Low,"webshot for Shiny/Teal apps",Few articles,Interactive testing
+Testing,withr,Temporary state management,Latest,Medium,"local_options, local_tempdir, with_*",Test setup,Test isolation
+Environment,renv,Package version locking,Latest,Implicit,"renv.lock, restore, snapshot",Entire project,Reproducibility
